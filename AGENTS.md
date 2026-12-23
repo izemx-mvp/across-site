@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+- Keep ACROSS as a frontend-only TanStack Start site with local content and simulated forms; the brief forbids backend services, external APIs, authentication, and personal-data persistence.
+- Use React/TypeScript, Tailwind v4, and Framer Motion within the existing TanStack Start setup to meet the requested stack without replacing the router.
