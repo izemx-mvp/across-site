@@ -1,5 +1,6 @@
 import { Logo } from "@/components/brand/Logo";
 import { AppLink } from "@/components/common/AppLink";
+import { mapsProfileUrl } from "@/config/site";
 import { useContent } from "@/i18n";
 
 import { LanguageSwitch } from "./LanguageSwitch";
@@ -67,6 +68,10 @@ export function Footer() {
               {site.address.street}
               <br />
               {site.address.postalCode} {site.address.city}
+              <br />
+              <AppLink href={mapsProfileUrl} className={item}>
+                {t.common.viewOnMaps}
+              </AppLink>
             </address>
             <dl className="text-mist">
               <dt className="font-semibold text-white">{t.common.hours}</dt>

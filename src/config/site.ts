@@ -76,10 +76,16 @@ export const siteIn: Record<Locale, Site> = { fr: site, en: siteEn };
 
 export const fullAddress = `${site.address.street}, ${site.address.postalCode} ${site.address.city}`;
 
-export const mapUrl = (locale: Locale) =>
-  `https://www.google.com/maps?q=${encodeURIComponent(
-    `${fullAddress}, ${site.address.country}`.replace(/\u2011/g, "-"),
-  )}&hl=${locale}&z=15&output=embed`;
+export const mapUrl =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3326.337321291167!2d-7.6475827!3d33.5186144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda62d2933dfc4e9%3A0x98f48fb47e819f98!2sAcross%20Academy!5e0!3m2!1sfr!2sma!4v1798116752254!5m2!1sfr!2sma";
+
+export const mapsProfileUrl = "https://maps.app.goo.gl/jNBBZFuX97xuAak76";
+
+/** The same map, with Google's own labels in the language of the page. */
+export const mapUrlIn: Record<Locale, string> = {
+  fr: mapUrl,
+  en: mapUrl.replaceAll("!1sfr", "!1sen"),
+};
 
 export function whatsappUrl(message: string): string {
   return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;

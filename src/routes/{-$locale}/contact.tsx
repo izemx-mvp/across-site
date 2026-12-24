@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageBand } from "@/components/common/PageBand";
 import { AppLink } from "@/components/common/AppLink";
 import { ProfileForm } from "@/components/forms/forms";
-import { mapUrl, whatsappUrl } from "@/config/site";
+import { mapsProfileUrl, mapUrlIn, whatsappUrl } from "@/config/site";
 import { getJob } from "@/data/jobs";
 import { areas } from "@/data/services";
 import { oneOf, profileIds, serviceIds, type ProfileId, type ServiceId } from "@/lib/forms";
@@ -142,16 +142,25 @@ function Contact() {
               <br />
               {site.address.postalCode} {site.address.city}, {site.address.country}
             </address>
+            <p className="mt-2">
+              <AppLink
+                href={mapsProfileUrl}
+                className="text-link inline-block py-1.5 font-semibold"
+              >
+                {t.common.viewOnMaps}
+              </AppLink>
+            </p>
           </div>
         </aside>
       </div>
 
       <section id="plan" aria-label={text.map}>
         <iframe
-          src={mapUrl(locale)}
+          src={mapUrlIn[locale]}
           title={text.mapTitle}
           loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
           className="block h-[26rem] w-full border-0 bg-mist"
         />
       </section>

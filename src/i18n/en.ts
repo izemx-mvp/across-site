@@ -16,6 +16,7 @@ export const en: UiText = {
     openQuote: "“",
     closeQuote: "”",
     address: "Address",
+    viewOnMaps: "View on Google Maps",
     hours: "Opening hours",
     colon: ":",
     hoursColon: ":",

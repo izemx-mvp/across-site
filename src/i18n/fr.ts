@@ -11,6 +11,7 @@ export const fr = {
     openQuote: "«\u00a0",
     closeQuote: "\u00a0»",
     address: "Adresse",
+    viewOnMaps: "Voir sur Google Maps",
     hours: "Horaires",
     /** Between a label and its value. */
     colon: "\u00a0:",
