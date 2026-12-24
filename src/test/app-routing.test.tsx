@@ -14,4 +14,15 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it.each(["/coaching", "/offres", "/offres/responsable-qse-agadir", "/mentions-legales"])(
+    "opens the same page for %s in both languages",
+    (path) => {
+      const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+      const page = router.matchRoutes(path).at(-1)?.routeId;
+
+      expect(page).not.toBe(rootRouteId);
+      expect(router.matchRoutes(`/en${path}`).at(-1)?.routeId).toBe(page);
+    },
+  );
 });

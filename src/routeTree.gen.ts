@@ -9,50 +9,353 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
+import { Route as Char123LocaleChar125RouteRouteImport } from './routes/{-$locale}/route'
+import { Route as Char123LocaleChar125IndexRouteImport } from './routes/{-$locale}/index'
+import { Route as Char123LocaleChar125CoachingRouteImport } from './routes/{-$locale}/coaching'
+import { Route as Char123LocaleChar125ConseilRouteImport } from './routes/{-$locale}/conseil'
+import { Route as Char123LocaleChar125ContactRouteImport } from './routes/{-$locale}/contact'
+import { Route as Char123LocaleChar125LeCabinetRouteImport } from './routes/{-$locale}/le-cabinet'
+import { Route as Char123LocaleChar125MentionsLegalesRouteImport } from './routes/{-$locale}/mentions-legales'
+import { Route as Char123LocaleChar125PolitiqueDeConfidentialiteRouteImport } from './routes/{-$locale}/politique-de-confidentialite'
+import { Route as Char123LocaleChar125RecrutementRouteImport } from './routes/{-$locale}/recrutement'
+import { Route as Char123LocaleChar125RendezVousRouteImport } from './routes/{-$locale}/rendez-vous'
+import { Route as Char123LocaleChar125BlogIndexRouteImport } from './routes/{-$locale}/blog.index'
+import { Route as Char123LocaleChar125BlogSlugRouteImport } from './routes/{-$locale}/blog.$slug'
+import { Route as Char123LocaleChar125OffresIndexRouteImport } from './routes/{-$locale}/offres.index'
+import { Route as Char123LocaleChar125OffresSlugRouteImport } from './routes/{-$locale}/offres.$slug'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
+const Char123LocaleChar125RouteRoute =
+  Char123LocaleChar125RouteRouteImport.update({
+    id: '/{-$locale}',
+    path: '/{-$locale}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LocaleChar125IndexRoute =
+  Char123LocaleChar125IndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125CoachingRoute =
+  Char123LocaleChar125CoachingRouteImport.update({
+    id: '/coaching',
+    path: '/coaching',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125ConseilRoute =
+  Char123LocaleChar125ConseilRouteImport.update({
+    id: '/conseil',
+    path: '/conseil',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125ContactRoute =
+  Char123LocaleChar125ContactRouteImport.update({
+    id: '/contact',
+    path: '/contact',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125LeCabinetRoute =
+  Char123LocaleChar125LeCabinetRouteImport.update({
+    id: '/le-cabinet',
+    path: '/le-cabinet',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125MentionsLegalesRoute =
+  Char123LocaleChar125MentionsLegalesRouteImport.update({
+    id: '/mentions-legales',
+    path: '/mentions-legales',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125PolitiqueDeConfidentialiteRoute =
+  Char123LocaleChar125PolitiqueDeConfidentialiteRouteImport.update({
+    id: '/politique-de-confidentialite',
+    path: '/politique-de-confidentialite',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125RecrutementRoute =
+  Char123LocaleChar125RecrutementRouteImport.update({
+    id: '/recrutement',
+    path: '/recrutement',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125RendezVousRoute =
+  Char123LocaleChar125RendezVousRouteImport.update({
+    id: '/rendez-vous',
+    path: '/rendez-vous',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125BlogIndexRoute =
+  Char123LocaleChar125BlogIndexRouteImport.update({
+    id: '/blog/',
+    path: '/blog/',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125BlogSlugRoute =
+  Char123LocaleChar125BlogSlugRouteImport.update({
+    id: '/blog/$slug',
+    path: '/blog/$slug',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125OffresIndexRoute =
+  Char123LocaleChar125OffresIndexRouteImport.update({
+    id: '/offres/',
+    path: '/offres/',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
+const Char123LocaleChar125OffresSlugRoute =
+  Char123LocaleChar125OffresSlugRouteImport.update({
+    id: '/offres/$slug',
+    path: '/offres/$slug',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
-  '/': typeof IndexRoute
+  '/{-$locale}': typeof Char123LocaleChar125RouteRouteWithChildren
+  '/{-$locale}/coaching': typeof Char123LocaleChar125CoachingRoute
+  '/{-$locale}/conseil': typeof Char123LocaleChar125ConseilRoute
+  '/{-$locale}/contact': typeof Char123LocaleChar125ContactRoute
+  '/{-$locale}/le-cabinet': typeof Char123LocaleChar125LeCabinetRoute
+  '/{-$locale}/mentions-legales': typeof Char123LocaleChar125MentionsLegalesRoute
+  '/{-$locale}/politique-de-confidentialite': typeof Char123LocaleChar125PolitiqueDeConfidentialiteRoute
+  '/{-$locale}/recrutement': typeof Char123LocaleChar125RecrutementRoute
+  '/{-$locale}/rendez-vous': typeof Char123LocaleChar125RendezVousRoute
+  '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
+  '/{-$locale}/blog/$slug': typeof Char123LocaleChar125BlogSlugRoute
+  '/{-$locale}/offres/$slug': typeof Char123LocaleChar125OffresSlugRoute
+  '/{-$locale}/blog/': typeof Char123LocaleChar125BlogIndexRoute
+  '/{-$locale}/offres/': typeof Char123LocaleChar125OffresIndexRoute
 }
 export interface FileRoutesByTo {
-  '/': typeof IndexRoute
+  '/{-$locale}/coaching': typeof Char123LocaleChar125CoachingRoute
+  '/{-$locale}/conseil': typeof Char123LocaleChar125ConseilRoute
+  '/{-$locale}/contact': typeof Char123LocaleChar125ContactRoute
+  '/{-$locale}/le-cabinet': typeof Char123LocaleChar125LeCabinetRoute
+  '/{-$locale}/mentions-legales': typeof Char123LocaleChar125MentionsLegalesRoute
+  '/{-$locale}/politique-de-confidentialite': typeof Char123LocaleChar125PolitiqueDeConfidentialiteRoute
+  '/{-$locale}/recrutement': typeof Char123LocaleChar125RecrutementRoute
+  '/{-$locale}/rendez-vous': typeof Char123LocaleChar125RendezVousRoute
+  '/{-$locale}': typeof Char123LocaleChar125IndexRoute
+  '/{-$locale}/blog/$slug': typeof Char123LocaleChar125BlogSlugRoute
+  '/{-$locale}/offres/$slug': typeof Char123LocaleChar125OffresSlugRoute
+  '/{-$locale}/blog': typeof Char123LocaleChar125BlogIndexRoute
+  '/{-$locale}/offres': typeof Char123LocaleChar125OffresIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
-  '/': typeof IndexRoute
+  '/{-$locale}': typeof Char123LocaleChar125RouteRouteWithChildren
+  '/{-$locale}/coaching': typeof Char123LocaleChar125CoachingRoute
+  '/{-$locale}/conseil': typeof Char123LocaleChar125ConseilRoute
+  '/{-$locale}/contact': typeof Char123LocaleChar125ContactRoute
+  '/{-$locale}/le-cabinet': typeof Char123LocaleChar125LeCabinetRoute
+  '/{-$locale}/mentions-legales': typeof Char123LocaleChar125MentionsLegalesRoute
+  '/{-$locale}/politique-de-confidentialite': typeof Char123LocaleChar125PolitiqueDeConfidentialiteRoute
+  '/{-$locale}/recrutement': typeof Char123LocaleChar125RecrutementRoute
+  '/{-$locale}/rendez-vous': typeof Char123LocaleChar125RendezVousRoute
+  '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
+  '/{-$locale}/blog/$slug': typeof Char123LocaleChar125BlogSlugRoute
+  '/{-$locale}/offres/$slug': typeof Char123LocaleChar125OffresSlugRoute
+  '/{-$locale}/blog/': typeof Char123LocaleChar125BlogIndexRoute
+  '/{-$locale}/offres/': typeof Char123LocaleChar125OffresIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/{-$locale}'
+    | '/{-$locale}/coaching'
+    | '/{-$locale}/conseil'
+    | '/{-$locale}/contact'
+    | '/{-$locale}/le-cabinet'
+    | '/{-$locale}/mentions-legales'
+    | '/{-$locale}/politique-de-confidentialite'
+    | '/{-$locale}/recrutement'
+    | '/{-$locale}/rendez-vous'
+    | '/{-$locale}/'
+    | '/{-$locale}/blog/$slug'
+    | '/{-$locale}/offres/$slug'
+    | '/{-$locale}/blog/'
+    | '/{-$locale}/offres/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/{-$locale}/coaching'
+    | '/{-$locale}/conseil'
+    | '/{-$locale}/contact'
+    | '/{-$locale}/le-cabinet'
+    | '/{-$locale}/mentions-legales'
+    | '/{-$locale}/politique-de-confidentialite'
+    | '/{-$locale}/recrutement'
+    | '/{-$locale}/rendez-vous'
+    | '/{-$locale}'
+    | '/{-$locale}/blog/$slug'
+    | '/{-$locale}/offres/$slug'
+    | '/{-$locale}/blog'
+    | '/{-$locale}/offres'
+  id:
+    | '__root__'
+    | '/{-$locale}'
+    | '/{-$locale}/coaching'
+    | '/{-$locale}/conseil'
+    | '/{-$locale}/contact'
+    | '/{-$locale}/le-cabinet'
+    | '/{-$locale}/mentions-legales'
+    | '/{-$locale}/politique-de-confidentialite'
+    | '/{-$locale}/recrutement'
+    | '/{-$locale}/rendez-vous'
+    | '/{-$locale}/'
+    | '/{-$locale}/blog/$slug'
+    | '/{-$locale}/offres/$slug'
+    | '/{-$locale}/blog/'
+    | '/{-$locale}/offres/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
-  IndexRoute: typeof IndexRoute
+  Char123LocaleChar125RouteRoute: typeof Char123LocaleChar125RouteRouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/{-$locale}': {
+      id: '/{-$locale}'
+      path: '/{-$locale}'
+      fullPath: '/{-$locale}'
+      preLoaderRoute: typeof Char123LocaleChar125RouteRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/{-$locale}/': {
+      id: '/{-$locale}/'
+      path: '/'
+      fullPath: '/{-$locale}/'
+      preLoaderRoute: typeof Char123LocaleChar125IndexRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/coaching': {
+      id: '/{-$locale}/coaching'
+      path: '/coaching'
+      fullPath: '/{-$locale}/coaching'
+      preLoaderRoute: typeof Char123LocaleChar125CoachingRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/conseil': {
+      id: '/{-$locale}/conseil'
+      path: '/conseil'
+      fullPath: '/{-$locale}/conseil'
+      preLoaderRoute: typeof Char123LocaleChar125ConseilRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/contact': {
+      id: '/{-$locale}/contact'
+      path: '/contact'
+      fullPath: '/{-$locale}/contact'
+      preLoaderRoute: typeof Char123LocaleChar125ContactRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/le-cabinet': {
+      id: '/{-$locale}/le-cabinet'
+      path: '/le-cabinet'
+      fullPath: '/{-$locale}/le-cabinet'
+      preLoaderRoute: typeof Char123LocaleChar125LeCabinetRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/mentions-legales': {
+      id: '/{-$locale}/mentions-legales'
+      path: '/mentions-legales'
+      fullPath: '/{-$locale}/mentions-legales'
+      preLoaderRoute: typeof Char123LocaleChar125MentionsLegalesRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/politique-de-confidentialite': {
+      id: '/{-$locale}/politique-de-confidentialite'
+      path: '/politique-de-confidentialite'
+      fullPath: '/{-$locale}/politique-de-confidentialite'
+      preLoaderRoute: typeof Char123LocaleChar125PolitiqueDeConfidentialiteRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/recrutement': {
+      id: '/{-$locale}/recrutement'
+      path: '/recrutement'
+      fullPath: '/{-$locale}/recrutement'
+      preLoaderRoute: typeof Char123LocaleChar125RecrutementRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/rendez-vous': {
+      id: '/{-$locale}/rendez-vous'
+      path: '/rendez-vous'
+      fullPath: '/{-$locale}/rendez-vous'
+      preLoaderRoute: typeof Char123LocaleChar125RendezVousRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/blog/': {
+      id: '/{-$locale}/blog/'
+      path: '/blog'
+      fullPath: '/{-$locale}/blog/'
+      preLoaderRoute: typeof Char123LocaleChar125BlogIndexRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/blog/$slug': {
+      id: '/{-$locale}/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/{-$locale}/blog/$slug'
+      preLoaderRoute: typeof Char123LocaleChar125BlogSlugRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/offres/': {
+      id: '/{-$locale}/offres/'
+      path: '/offres'
+      fullPath: '/{-$locale}/offres/'
+      preLoaderRoute: typeof Char123LocaleChar125OffresIndexRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
+    '/{-$locale}/offres/$slug': {
+      id: '/{-$locale}/offres/$slug'
+      path: '/offres/$slug'
+      fullPath: '/{-$locale}/offres/$slug'
+      preLoaderRoute: typeof Char123LocaleChar125OffresSlugRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
     }
   }
 }
 
+interface Char123LocaleChar125RouteRouteChildren {
+  Char123LocaleChar125CoachingRoute: typeof Char123LocaleChar125CoachingRoute
+  Char123LocaleChar125ConseilRoute: typeof Char123LocaleChar125ConseilRoute
+  Char123LocaleChar125ContactRoute: typeof Char123LocaleChar125ContactRoute
+  Char123LocaleChar125LeCabinetRoute: typeof Char123LocaleChar125LeCabinetRoute
+  Char123LocaleChar125MentionsLegalesRoute: typeof Char123LocaleChar125MentionsLegalesRoute
+  Char123LocaleChar125PolitiqueDeConfidentialiteRoute: typeof Char123LocaleChar125PolitiqueDeConfidentialiteRoute
+  Char123LocaleChar125RecrutementRoute: typeof Char123LocaleChar125RecrutementRoute
+  Char123LocaleChar125RendezVousRoute: typeof Char123LocaleChar125RendezVousRoute
+  Char123LocaleChar125IndexRoute: typeof Char123LocaleChar125IndexRoute
+  Char123LocaleChar125BlogSlugRoute: typeof Char123LocaleChar125BlogSlugRoute
+  Char123LocaleChar125OffresSlugRoute: typeof Char123LocaleChar125OffresSlugRoute
+  Char123LocaleChar125BlogIndexRoute: typeof Char123LocaleChar125BlogIndexRoute
+  Char123LocaleChar125OffresIndexRoute: typeof Char123LocaleChar125OffresIndexRoute
+}
+
+const Char123LocaleChar125RouteRouteChildren: Char123LocaleChar125RouteRouteChildren =
+  {
+    Char123LocaleChar125CoachingRoute: Char123LocaleChar125CoachingRoute,
+    Char123LocaleChar125ConseilRoute: Char123LocaleChar125ConseilRoute,
+    Char123LocaleChar125ContactRoute: Char123LocaleChar125ContactRoute,
+    Char123LocaleChar125LeCabinetRoute: Char123LocaleChar125LeCabinetRoute,
+    Char123LocaleChar125MentionsLegalesRoute:
+      Char123LocaleChar125MentionsLegalesRoute,
+    Char123LocaleChar125PolitiqueDeConfidentialiteRoute:
+      Char123LocaleChar125PolitiqueDeConfidentialiteRoute,
+    Char123LocaleChar125RecrutementRoute: Char123LocaleChar125RecrutementRoute,
+    Char123LocaleChar125RendezVousRoute: Char123LocaleChar125RendezVousRoute,
+    Char123LocaleChar125IndexRoute: Char123LocaleChar125IndexRoute,
+    Char123LocaleChar125BlogSlugRoute: Char123LocaleChar125BlogSlugRoute,
+    Char123LocaleChar125OffresSlugRoute: Char123LocaleChar125OffresSlugRoute,
+    Char123LocaleChar125BlogIndexRoute: Char123LocaleChar125BlogIndexRoute,
+    Char123LocaleChar125OffresIndexRoute: Char123LocaleChar125OffresIndexRoute,
+  }
+
+const Char123LocaleChar125RouteRouteWithChildren =
+  Char123LocaleChar125RouteRoute._addFileChildren(
+    Char123LocaleChar125RouteRouteChildren,
+  )
+
 const rootRouteChildren: RootRouteChildren = {
-  IndexRoute: IndexRoute,
+  Char123LocaleChar125RouteRoute: Char123LocaleChar125RouteRouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
